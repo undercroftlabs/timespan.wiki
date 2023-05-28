@@ -56,7 +56,7 @@ Create a new Timespan instance.
 
 #### Defined in
 
-[timespan.ts:59](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L59)
+[timespan.ts:59](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L59)
 
 ## Properties
 
@@ -66,7 +66,7 @@ Create a new Timespan instance.
 
 #### Defined in
 
-[timespan.ts:8](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L8)
+[timespan.ts:8](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L8)
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-[timespan.ts:7](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L7)
+[timespan.ts:7](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L7)
 
 ___
 
@@ -86,7 +86,7 @@ ___
 
 #### Defined in
 
-[timespan.ts:10](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L10)
+[timespan.ts:10](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L10)
 
 ___
 
@@ -96,7 +96,7 @@ ___
 
 #### Defined in
 
-[timespan.ts:9](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L9)
+[timespan.ts:9](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L9)
 
 ___
 
@@ -106,7 +106,7 @@ ___
 
 #### Defined in
 
-[timespan.ts:11](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L11)
+[timespan.ts:11](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L11)
 
 ___
 
@@ -116,7 +116,7 @@ ___
 
 #### Defined in
 
-[timespan.ts:12](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L12)
+[timespan.ts:12](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L12)
 
 ## Accessors
 
@@ -134,7 +134,7 @@ The end date.
 
 #### Defined in
 
-[timespan.ts:79](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L79)
+[timespan.ts:79](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L79)
 
 ___
 
@@ -152,7 +152,7 @@ The start date.
 
 #### Defined in
 
-[timespan.ts:71](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L71)
+[timespan.ts:71](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L71)
 
 ## Methods
 
@@ -170,7 +170,7 @@ The string representation of the timespan.
 
 #### Defined in
 
-[timespan.ts:200](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L200)
+[timespan.ts:200](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L200)
 
 ___
 
@@ -188,7 +188,7 @@ The TimeFrame object representing the timespan.
 
 #### Defined in
 
-[timespan.ts:167](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L167)
+[timespan.ts:167](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L167)
 
 ___
 
@@ -206,7 +206,7 @@ The duration in days.
 
 #### Defined in
 
-[timespan.ts:135](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L135)
+[timespan.ts:135](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L135)
 
 ___
 
@@ -224,7 +224,7 @@ The duration in hours.
 
 #### Defined in
 
-[timespan.ts:127](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L127)
+[timespan.ts:127](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L127)
 
 ___
 
@@ -242,7 +242,7 @@ The duration in milliseconds.
 
 #### Defined in
 
-[timespan.ts:103](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L103)
+[timespan.ts:103](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L103)
 
 ___
 
@@ -260,7 +260,7 @@ The duration in minutes.
 
 #### Defined in
 
-[timespan.ts:119](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L119)
+[timespan.ts:119](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L119)
 
 ___
 
@@ -278,7 +278,7 @@ The duration in months.
 
 #### Defined in
 
-[timespan.ts:151](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L151)
+[timespan.ts:151](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L151)
 
 ___
 
@@ -296,7 +296,7 @@ The duration in seconds.
 
 #### Defined in
 
-[timespan.ts:111](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L111)
+[timespan.ts:111](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L111)
 
 ___
 
@@ -314,7 +314,7 @@ The string representation of the timespan.
 
 #### Defined in
 
-[timespan.ts:95](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L95)
+[timespan.ts:95](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L95)
 
 ___
 
@@ -332,7 +332,7 @@ The TimeFrame object representing the timespan.
 
 #### Defined in
 
-[timespan.ts:87](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L87)
+[timespan.ts:87](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L87)
 
 ___
 
@@ -350,7 +350,7 @@ The duration in weeks.
 
 #### Defined in
 
-[timespan.ts:143](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L143)
+[timespan.ts:143](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L143)
 
 ___
 
@@ -368,7 +368,7 @@ The duration in years.
 
 #### Defined in
 
-[timespan.ts:159](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L159)
+[timespan.ts:159](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L159)
 
 ___
 
@@ -396,7 +396,7 @@ A Timespan instance representing the parsed timespan.
 
 #### Defined in
 
-[timespan.ts:20](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L20)
+[timespan.ts:20](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L20)
 
 ___
 
@@ -427,4 +427,4 @@ True if the unit is a key of the object, false otherwise.
 
 #### Defined in
 
-[timespan.ts:226](https://github.com/mikejg101/timespan/blob/c285465/src/timespan.ts#L226)
+[timespan.ts:226](https://github.com/mikejg101/timespan/blob/1c43a06/src/timespan.ts#L226)
