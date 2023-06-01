@@ -17,4 +17,4 @@ Precomputed values for efficient conversion.
 
 #### Defined in
 
-[unit-multipliers.ts:5](https://github.com/mikejg101/timespan/blob/1c43a06/src/unit-multipliers.ts#L5)
+[unit-multipliers.ts:5](https://github.com/mikejg101/timespan/blob/2a33d38/src/unit-multipliers.ts#L5)

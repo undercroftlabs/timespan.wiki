@@ -14,4 +14,4 @@
 
 #### Defined in
 
-[time-conversion.ts:3](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-conversion.ts#L3)
+[time-conversion.ts:3](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-conversion.ts#L3)

@@ -57,7 +57,7 @@ Months
 
 #### Defined in
 
-[time-unit.ts:148](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L148)
+[time-unit.ts:148](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L148)
 
 ___
 
@@ -69,7 +69,7 @@ Days
 
 #### Defined in
 
-[time-unit.ts:103](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L103)
+[time-unit.ts:103](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L103)
 
 ___
 
@@ -81,7 +81,7 @@ Alias for days: 'days'
 
 #### Defined in
 
-[time-unit.ts:113](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L113)
+[time-unit.ts:113](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L113)
 
 ___
 
@@ -93,7 +93,7 @@ Alias for days: 'days'
 
 #### Defined in
 
-[time-unit.ts:118](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L118)
+[time-unit.ts:118](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L118)
 
 ___
 
@@ -105,7 +105,7 @@ Alias for days: 'days'
 
 #### Defined in
 
-[time-unit.ts:108](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L108)
+[time-unit.ts:108](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L108)
 
 ___
 
@@ -117,7 +117,7 @@ Hours
 
 #### Defined in
 
-[time-unit.ts:78](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L78)
+[time-unit.ts:78](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L78)
 
 ___
 
@@ -129,7 +129,7 @@ Alias for hours: 'hours'
 
 #### Defined in
 
-[time-unit.ts:93](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L93)
+[time-unit.ts:93](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L93)
 
 ___
 
@@ -141,7 +141,7 @@ Alias for hours: 'hours'
 
 #### Defined in
 
-[time-unit.ts:98](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L98)
+[time-unit.ts:98](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L98)
 
 ___
 
@@ -153,7 +153,7 @@ Alias for hours: 'hours'
 
 #### Defined in
 
-[time-unit.ts:83](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L83)
+[time-unit.ts:83](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L83)
 
 ___
 
@@ -165,7 +165,7 @@ Alias for hours: 'hours'
 
 #### Defined in
 
-[time-unit.ts:88](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L88)
+[time-unit.ts:88](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L88)
 
 ___
 
@@ -177,7 +177,7 @@ Minutes
 
 #### Defined in
 
-[time-unit.ts:53](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L53)
+[time-unit.ts:53](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L53)
 
 ___
 
@@ -189,7 +189,7 @@ Alias for milliseconds: 'milliseconds'
 
 #### Defined in
 
-[time-unit.ts:23](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L23)
+[time-unit.ts:23](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L23)
 
 ___
 
@@ -201,7 +201,7 @@ Alias for minutes: 'minutes'
 
 #### Defined in
 
-[time-unit.ts:58](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L58)
+[time-unit.ts:58](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L58)
 
 ___
 
@@ -213,7 +213,7 @@ Alias for minutes: 'minutes'
 
 #### Defined in
 
-[time-unit.ts:63](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L63)
+[time-unit.ts:63](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L63)
 
 ___
 
@@ -225,7 +225,7 @@ Alias for minutes: 'minutes'
 
 #### Defined in
 
-[time-unit.ts:68](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L68)
+[time-unit.ts:68](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L68)
 
 ___
 
@@ -237,7 +237,7 @@ Alias for minutes: 'minutes'
 
 #### Defined in
 
-[time-unit.ts:73](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L73)
+[time-unit.ts:73](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L73)
 
 ___
 
@@ -249,7 +249,7 @@ Alias for months: 'months'
 
 #### Defined in
 
-[time-unit.ts:153](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L153)
+[time-unit.ts:153](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L153)
 
 ___
 
@@ -261,7 +261,7 @@ Alias for months: 'months'
 
 #### Defined in
 
-[time-unit.ts:163](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L163)
+[time-unit.ts:163](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L163)
 
 ___
 
@@ -273,7 +273,7 @@ Alias for months: 'months'
 
 #### Defined in
 
-[time-unit.ts:168](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L168)
+[time-unit.ts:168](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L168)
 
 ___
 
@@ -285,7 +285,7 @@ Alias for months: 'months'
 
 #### Defined in
 
-[time-unit.ts:158](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L158)
+[time-unit.ts:158](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L158)
 
 ___
 
@@ -297,7 +297,7 @@ Milliseconds
 
 #### Defined in
 
-[time-unit.ts:8](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L8)
+[time-unit.ts:8](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L8)
 
 ___
 
@@ -309,7 +309,7 @@ Alias for milliseconds: 'milliseconds'
 
 #### Defined in
 
-[time-unit.ts:18](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L18)
+[time-unit.ts:18](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L18)
 
 ___
 
@@ -321,7 +321,7 @@ Alias for milliseconds: 'milliseconds'
 
 #### Defined in
 
-[time-unit.ts:13](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L13)
+[time-unit.ts:13](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L13)
 
 ___
 
@@ -333,7 +333,7 @@ Seconds
 
 #### Defined in
 
-[time-unit.ts:28](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L28)
+[time-unit.ts:28](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L28)
 
 ___
 
@@ -345,7 +345,7 @@ Alias for seconds: 'seconds'
 
 #### Defined in
 
-[time-unit.ts:33](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L33)
+[time-unit.ts:33](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L33)
 
 ___
 
@@ -357,7 +357,7 @@ Alias for seconds: 'seconds'
 
 #### Defined in
 
-[time-unit.ts:43](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L43)
+[time-unit.ts:43](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L43)
 
 ___
 
@@ -369,7 +369,7 @@ Alias for seconds: 'seconds'
 
 #### Defined in
 
-[time-unit.ts:48](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L48)
+[time-unit.ts:48](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L48)
 
 ___
 
@@ -381,7 +381,7 @@ Alias for seconds: 'seconds'
 
 #### Defined in
 
-[time-unit.ts:38](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L38)
+[time-unit.ts:38](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L38)
 
 ___
 
@@ -393,7 +393,7 @@ Weeks
 
 #### Defined in
 
-[time-unit.ts:123](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L123)
+[time-unit.ts:123](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L123)
 
 ___
 
@@ -405,7 +405,7 @@ Alias for weeks: 'weeks'
 
 #### Defined in
 
-[time-unit.ts:138](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L138)
+[time-unit.ts:138](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L138)
 
 ___
 
@@ -417,7 +417,7 @@ Alias for weeks: 'weeks'
 
 #### Defined in
 
-[time-unit.ts:143](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L143)
+[time-unit.ts:143](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L143)
 
 ___
 
@@ -429,7 +429,7 @@ Alias for weeks: 'weeks'
 
 #### Defined in
 
-[time-unit.ts:128](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L128)
+[time-unit.ts:128](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L128)
 
 ___
 
@@ -441,7 +441,7 @@ Alias for weeks: 'weeks'
 
 #### Defined in
 
-[time-unit.ts:133](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L133)
+[time-unit.ts:133](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L133)
 
 ___
 
@@ -453,7 +453,7 @@ Years
 
 #### Defined in
 
-[time-unit.ts:173](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L173)
+[time-unit.ts:173](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L173)
 
 ___
 
@@ -465,7 +465,7 @@ Alias for years: 'years'
 
 #### Defined in
 
-[time-unit.ts:188](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L188)
+[time-unit.ts:188](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L188)
 
 ___
 
@@ -477,7 +477,7 @@ Alias for years: 'years'
 
 #### Defined in
 
-[time-unit.ts:193](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L193)
+[time-unit.ts:193](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L193)
 
 ___
 
@@ -489,7 +489,7 @@ Alias for years: 'years'
 
 #### Defined in
 
-[time-unit.ts:178](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L178)
+[time-unit.ts:178](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L178)
 
 ___
 
@@ -501,4 +501,4 @@ Alias for years: 'years'
 
 #### Defined in
 
-[time-unit.ts:183](https://github.com/mikejg101/timespan/blob/1c43a06/src/time-unit.ts#L183)
+[time-unit.ts:183](https://github.com/mikejg101/timespan/blob/2a33d38/src/time-unit.ts#L183)
