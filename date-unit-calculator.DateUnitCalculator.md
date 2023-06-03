@@ -39,7 +39,7 @@ Constructs a new DateUnitCalculator instance.
 
 #### Defined in
 
-[date-unit-calculator.ts:18](https://github.com/mikejg101/timespan/blob/698377f/src/date-unit-calculator.ts#L18)
+[date-unit-calculator.ts:18](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-calculator.ts#L18)
 
 ## Properties
 
@@ -51,7 +51,7 @@ The conversion table containing the date unit converters.
 
 #### Defined in
 
-[date-unit-calculator.ts:11](https://github.com/mikejg101/timespan/blob/698377f/src/date-unit-calculator.ts#L11)
+[date-unit-calculator.ts:11](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-calculator.ts#L11)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[date-unit-calculator.ts:13](https://github.com/mikejg101/timespan/blob/698377f/src/date-unit-calculator.ts#L13)
+[date-unit-calculator.ts:13](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-calculator.ts#L13)
 
 ## Methods
 
@@ -85,7 +85,7 @@ The abbreviated form of the unit.
 
 #### Defined in
 
-[date-unit-calculator.ts:57](https://github.com/mikejg101/timespan/blob/698377f/src/date-unit-calculator.ts#L57)
+[date-unit-calculator.ts:57](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-calculator.ts#L57)
 
 ___
 
@@ -111,7 +111,7 @@ The new date after adding the units.
 
 #### Defined in
 
-[date-unit-calculator.ts:69](https://github.com/mikejg101/timespan/blob/698377f/src/date-unit-calculator.ts#L69)
+[date-unit-calculator.ts:69](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-calculator.ts#L69)
 
 ___
 
@@ -137,7 +137,7 @@ The number of units between the two dates.
 
 #### Defined in
 
-[date-unit-calculator.ts:81](https://github.com/mikejg101/timespan/blob/698377f/src/date-unit-calculator.ts#L81)
+[date-unit-calculator.ts:81](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-calculator.ts#L81)
 
 ___
 
@@ -161,7 +161,7 @@ The number of milliseconds per unit.
 
 #### Defined in
 
-[date-unit-calculator.ts:37](https://github.com/mikejg101/timespan/blob/698377f/src/date-unit-calculator.ts#L37)
+[date-unit-calculator.ts:37](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-calculator.ts#L37)
 
 ___
 
@@ -185,7 +185,7 @@ The plural form of the unit.
 
 #### Defined in
 
-[date-unit-calculator.ts:47](https://github.com/mikejg101/timespan/blob/698377f/src/date-unit-calculator.ts#L47)
+[date-unit-calculator.ts:47](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-calculator.ts#L47)
 
 ___
 
@@ -207,7 +207,7 @@ ___
 
 #### Defined in
 
-[date-unit-calculator.ts:110](https://github.com/mikejg101/timespan/blob/698377f/src/date-unit-calculator.ts#L110)
+[date-unit-calculator.ts:110](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-calculator.ts#L110)
 
 ___
 
@@ -229,7 +229,7 @@ ___
 
 #### Defined in
 
-[date-unit-calculator.ts:120](https://github.com/mikejg101/timespan/blob/698377f/src/date-unit-calculator.ts#L120)
+[date-unit-calculator.ts:120](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-calculator.ts#L120)
 
 ___
 
@@ -249,7 +249,7 @@ ___
 
 #### Defined in
 
-[date-unit-calculator.ts:98](https://github.com/mikejg101/timespan/blob/698377f/src/date-unit-calculator.ts#L98)
+[date-unit-calculator.ts:98](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-calculator.ts#L98)
 
 ___
 
@@ -270,7 +270,7 @@ ___
 
 #### Defined in
 
-[date-unit-calculator.ts:86](https://github.com/mikejg101/timespan/blob/698377f/src/date-unit-calculator.ts#L86)
+[date-unit-calculator.ts:86](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-calculator.ts#L86)
 
 ___
 
@@ -290,7 +290,7 @@ ___
 
 #### Defined in
 
-[date-unit-calculator.ts:92](https://github.com/mikejg101/timespan/blob/698377f/src/date-unit-calculator.ts#L92)
+[date-unit-calculator.ts:92](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-calculator.ts#L92)
 
 ___
 
@@ -310,4 +310,4 @@ ___
 
 #### Defined in
 
-[date-unit-calculator.ts:104](https://github.com/mikejg101/timespan/blob/698377f/src/date-unit-calculator.ts#L104)
+[date-unit-calculator.ts:104](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-calculator.ts#L104)
