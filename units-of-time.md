@@ -22,7 +22,7 @@
 
 #### Defined in
 
-[units-of-time.ts:10](https://github.com/mikejg101/timespan/blob/090c398/src/units-of-time.ts#L10)
+[units-of-time.ts:10](https://github.com/mikejg101/timespan/blob/d4784d7/src/units-of-time.ts#L10)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[units-of-time.ts:9](https://github.com/mikejg101/timespan/blob/090c398/src/units-of-time.ts#L9)
+[units-of-time.ts:9](https://github.com/mikejg101/timespan/blob/d4784d7/src/units-of-time.ts#L9)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[units-of-time.ts:1](https://github.com/mikejg101/timespan/blob/090c398/src/units-of-time.ts#L1)
+[units-of-time.ts:1](https://github.com/mikejg101/timespan/blob/d4784d7/src/units-of-time.ts#L1)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[units-of-time.ts:8](https://github.com/mikejg101/timespan/blob/090c398/src/units-of-time.ts#L8)
+[units-of-time.ts:8](https://github.com/mikejg101/timespan/blob/d4784d7/src/units-of-time.ts#L8)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[units-of-time.ts:12](https://github.com/mikejg101/timespan/blob/090c398/src/units-of-time.ts#L12)
+[units-of-time.ts:12](https://github.com/mikejg101/timespan/blob/d4784d7/src/units-of-time.ts#L12)
 
 ___
 
@@ -72,7 +72,7 @@ ___
 
 #### Defined in
 
-[units-of-time.ts:7](https://github.com/mikejg101/timespan/blob/090c398/src/units-of-time.ts#L7)
+[units-of-time.ts:7](https://github.com/mikejg101/timespan/blob/d4784d7/src/units-of-time.ts#L7)
 
 ___
 
@@ -84,7 +84,7 @@ Enumeration of time units.
 
 #### Defined in
 
-[units-of-time.ts:18](https://github.com/mikejg101/timespan/blob/090c398/src/units-of-time.ts#L18)
+[units-of-time.ts:18](https://github.com/mikejg101/timespan/blob/d4784d7/src/units-of-time.ts#L18)
 
 ___
 
@@ -94,7 +94,7 @@ ___
 
 #### Defined in
 
-[units-of-time.ts:11](https://github.com/mikejg101/timespan/blob/090c398/src/units-of-time.ts#L11)
+[units-of-time.ts:11](https://github.com/mikejg101/timespan/blob/d4784d7/src/units-of-time.ts#L11)
 
 ___
 
@@ -104,4 +104,4 @@ ___
 
 #### Defined in
 
-[units-of-time.ts:13](https://github.com/mikejg101/timespan/blob/090c398/src/units-of-time.ts#L13)
+[units-of-time.ts:13](https://github.com/mikejg101/timespan/blob/d4784d7/src/units-of-time.ts#L13)

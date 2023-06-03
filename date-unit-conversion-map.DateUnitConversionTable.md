@@ -85,7 +85,7 @@ A table of date unit converters for different time units.
 
 #### Defined in
 
-[date-unit-conversion-map.ts:25](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-conversion-map.ts#L25)
+[date-unit-conversion-map.ts:25](https://github.com/mikejg101/timespan/blob/d4784d7/src/date-unit-conversion-map.ts#L25)
 
 ___
 
@@ -95,7 +95,7 @@ ___
 
 #### Defined in
 
-[date-unit-conversion-map.ts:19](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-conversion-map.ts#L19)
+[date-unit-conversion-map.ts:19](https://github.com/mikejg101/timespan/blob/d4784d7/src/date-unit-conversion-map.ts#L19)
 
 ___
 
@@ -105,7 +105,7 @@ ___
 
 #### Defined in
 
-[date-unit-conversion-map.ts:20](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-conversion-map.ts#L20)
+[date-unit-conversion-map.ts:20](https://github.com/mikejg101/timespan/blob/d4784d7/src/date-unit-conversion-map.ts#L20)
 
 ___
 
@@ -115,7 +115,7 @@ ___
 
 #### Defined in
 
-[date-unit-conversion-map.ts:23](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-conversion-map.ts#L23)
+[date-unit-conversion-map.ts:23](https://github.com/mikejg101/timespan/blob/d4784d7/src/date-unit-conversion-map.ts#L23)
 
 ___
 
@@ -125,7 +125,7 @@ ___
 
 #### Defined in
 
-[date-unit-conversion-map.ts:21](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-conversion-map.ts#L21)
+[date-unit-conversion-map.ts:21](https://github.com/mikejg101/timespan/blob/d4784d7/src/date-unit-conversion-map.ts#L21)
 
 ___
 
@@ -135,7 +135,7 @@ ___
 
 #### Defined in
 
-[date-unit-conversion-map.ts:17](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-conversion-map.ts#L17)
+[date-unit-conversion-map.ts:17](https://github.com/mikejg101/timespan/blob/d4784d7/src/date-unit-conversion-map.ts#L17)
 
 ___
 
@@ -145,7 +145,7 @@ ___
 
 #### Defined in
 
-[date-unit-conversion-map.ts:22](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-conversion-map.ts#L22)
+[date-unit-conversion-map.ts:22](https://github.com/mikejg101/timespan/blob/d4784d7/src/date-unit-conversion-map.ts#L22)
 
 ___
 
@@ -155,7 +155,7 @@ ___
 
 #### Defined in
 
-[date-unit-conversion-map.ts:18](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-conversion-map.ts#L18)
+[date-unit-conversion-map.ts:18](https://github.com/mikejg101/timespan/blob/d4784d7/src/date-unit-conversion-map.ts#L18)
 
 ___
 
@@ -165,7 +165,7 @@ ___
 
 #### Defined in
 
-[date-unit-conversion-map.ts:16](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-conversion-map.ts#L16)
+[date-unit-conversion-map.ts:16](https://github.com/mikejg101/timespan/blob/d4784d7/src/date-unit-conversion-map.ts#L16)
 
 ## Methods
 
@@ -193,4 +193,4 @@ The date unit converter.
 
 #### Defined in
 
-[date-unit-conversion-map.ts:76](https://github.com/mikejg101/timespan/blob/090c398/src/date-unit-conversion-map.ts#L76)
+[date-unit-conversion-map.ts:76](https://github.com/mikejg101/timespan/blob/d4784d7/src/date-unit-conversion-map.ts#L76)
