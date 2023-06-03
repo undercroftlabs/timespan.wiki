@@ -4,6 +4,10 @@
 
 Represents a time frame with various units of time.
 
+## Indexable
+
+▪ [key: `string`]: `number` \| `undefined`
+
 ## Table of contents
 
 ### Properties
@@ -27,7 +31,7 @@ The amount of time in days.
 
 #### Defined in
 
-[timeframe.ts:24](https://github.com/mikejg101/timespan/blob/2a33d38/src/timeframe.ts#L24)
+[timeframe.ts:25](https://github.com/mikejg101/timespan/blob/698377f/src/timeframe.ts#L25)
 
 ___
 
@@ -39,7 +43,7 @@ The amount of time in hours.
 
 #### Defined in
 
-[timeframe.ts:20](https://github.com/mikejg101/timespan/blob/2a33d38/src/timeframe.ts#L20)
+[timeframe.ts:21](https://github.com/mikejg101/timespan/blob/698377f/src/timeframe.ts#L21)
 
 ___
 
@@ -51,7 +55,7 @@ The amount of time in milliseconds.
 
 #### Defined in
 
-[timeframe.ts:8](https://github.com/mikejg101/timespan/blob/2a33d38/src/timeframe.ts#L8)
+[timeframe.ts:9](https://github.com/mikejg101/timespan/blob/698377f/src/timeframe.ts#L9)
 
 ___
 
@@ -63,7 +67,7 @@ The amount of time in minutes.
 
 #### Defined in
 
-[timeframe.ts:16](https://github.com/mikejg101/timespan/blob/2a33d38/src/timeframe.ts#L16)
+[timeframe.ts:17](https://github.com/mikejg101/timespan/blob/698377f/src/timeframe.ts#L17)
 
 ___
 
@@ -75,7 +79,7 @@ The amount of time in months.
 
 #### Defined in
 
-[timeframe.ts:32](https://github.com/mikejg101/timespan/blob/2a33d38/src/timeframe.ts#L32)
+[timeframe.ts:33](https://github.com/mikejg101/timespan/blob/698377f/src/timeframe.ts#L33)
 
 ___
 
@@ -87,7 +91,7 @@ The amount of time in seconds.
 
 #### Defined in
 
-[timeframe.ts:12](https://github.com/mikejg101/timespan/blob/2a33d38/src/timeframe.ts#L12)
+[timeframe.ts:13](https://github.com/mikejg101/timespan/blob/698377f/src/timeframe.ts#L13)
 
 ___
 
@@ -99,7 +103,7 @@ The amount of time in weeks.
 
 #### Defined in
 
-[timeframe.ts:28](https://github.com/mikejg101/timespan/blob/2a33d38/src/timeframe.ts#L28)
+[timeframe.ts:29](https://github.com/mikejg101/timespan/blob/698377f/src/timeframe.ts#L29)
 
 ___
 
@@ -111,4 +115,4 @@ The amount of time in years.
 
 #### Defined in
 
-[timeframe.ts:36](https://github.com/mikejg101/timespan/blob/2a33d38/src/timeframe.ts#L36)
+[timeframe.ts:37](https://github.com/mikejg101/timespan/blob/698377f/src/timeframe.ts#L37)

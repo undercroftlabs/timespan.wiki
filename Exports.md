@@ -4,10 +4,9 @@
 
 ### Modules
 
-- [abbreviated-time-unit](../wiki/abbreviated-time-unit)
+- [date-unit-calculator](../wiki/date-unit-calculator)
+- [date-unit-conversion-map](../wiki/date-unit-conversion-map)
 - [index](../wiki/index)
-- [time-conversion](../wiki/time-conversion)
-- [time-unit](../wiki/time-unit)
 - [timeframe](../wiki/timeframe)
 - [timespan](../wiki/timespan)
-- [unit-multipliers](../wiki/unit-multipliers)
+- [units-of-time](../wiki/units-of-time)
