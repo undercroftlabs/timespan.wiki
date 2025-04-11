@@ -17,7 +17,7 @@ Represents a time span between two dates.
 - [stringValue](../wiki/timespan.Timespan#stringvalue)
 - [timeDiff](../wiki/timespan.Timespan#timediff)
 - [timeFrame](../wiki/timespan.Timespan#timeframe)
-- [allowedWhitspacePattern](../wiki/timespan.Timespan#allowedwhitspacepattern)
+- [allowedWhitespacePattern](../wiki/timespan.Timespan#allowedwhitespacepattern)
 - [dateUnitCalculator](../wiki/timespan.Timespan#dateunitcalculator)
 - [daysPerWeek](../wiki/timespan.Timespan#daysperweek)
 - [inputRegexUnitIndex](../wiki/timespan.Timespan#inputregexunitindex)
@@ -71,7 +71,7 @@ Create a new Timespan instance.
 
 #### Defined in
 
-[timespan.ts:325](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L325)
+[timespan.ts:322](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L322)
 
 ## Properties
 
@@ -83,7 +83,7 @@ The end of the time span.
 
 #### Defined in
 
-[timespan.ts:19](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L19)
+[timespan.ts:19](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L19)
 
 ___
 
@@ -95,7 +95,7 @@ The start of the time span.
 
 #### Defined in
 
-[timespan.ts:14](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L14)
+[timespan.ts:14](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L14)
 
 ___
 
@@ -104,12 +104,12 @@ ___
 • `Private` `Readonly` **stringValue**: `string`
 
 We precalculate the string value when the Timespan
-is created so you don't incure as much memory cost generating
+is created so you don't incur as much memory cost generating
 it when you want to use it.
 
 #### Defined in
 
-[timespan.ts:31](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L31)
+[timespan.ts:31](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L31)
 
 ___
 
@@ -121,7 +121,7 @@ The number of milliseconds between the two dates.
 
 #### Defined in
 
-[timespan.ts:24](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L24)
+[timespan.ts:24](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L24)
 
 ___
 
@@ -131,17 +131,17 @@ ___
 
 We go ahead and generate the TimeFrame when the Timespan
 is created. This way you can go ahead and get the timeframe
-at only point without incuring any extra memory cost.
+at only point without incurring any extra memory cost.
 
 #### Defined in
 
-[timespan.ts:38](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L38)
+[timespan.ts:38](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L38)
 
 ___
 
-### allowedWhitspacePattern
+### allowedWhitespacePattern
 
-▪ `Static` `Private` `Readonly` **allowedWhitspacePattern**: `RegExp`
+▪ `Static` `Private` `Readonly` **allowedWhitespacePattern**: `RegExp`
 
 /^[a-zA-Z0-9\s]+$/
 
@@ -179,7 +179,7 @@ characters that are not part of the allowed character set.
 
 #### Defined in
 
-[timespan.ts:140](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L140)
+[timespan.ts:140](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L140)
 
 ___
 
@@ -189,7 +189,7 @@ ___
 
 #### Defined in
 
-[timespan.ts:10](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L10)
+[timespan.ts:10](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L10)
 
 ___
 
@@ -201,7 +201,7 @@ The number of days in a week.
 
 #### Defined in
 
-[timespan.ts:56](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L56)
+[timespan.ts:56](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L56)
 
 ___
 
@@ -214,7 +214,7 @@ regex match.
 
 #### Defined in
 
-[timespan.ts:50](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L50)
+[timespan.ts:50](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L50)
 
 ___
 
@@ -227,7 +227,7 @@ regex match.
 
 #### Defined in
 
-[timespan.ts:44](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L44)
+[timespan.ts:44](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L44)
 
 ___
 
@@ -272,7 +272,7 @@ A few examples of acceptable inputs are:
 
 #### Defined in
 
-[timespan.ts:103](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L103)
+[timespan.ts:103](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L103)
 
 ___
 
@@ -288,7 +288,7 @@ such as a user typing input into an input field on the internet.
 
 #### Defined in
 
-[timespan.ts:65](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L65)
+[timespan.ts:65](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L65)
 
 ## Accessors
 
@@ -306,7 +306,7 @@ The end date.
 
 #### Defined in
 
-[timespan.ts:345](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L345)
+[timespan.ts:342](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L342)
 
 ___
 
@@ -324,7 +324,7 @@ The start date.
 
 #### Defined in
 
-[timespan.ts:337](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L337)
+[timespan.ts:334](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L334)
 
 ## Methods
 
@@ -342,7 +342,7 @@ The string representation of the timespan.
 
 #### Defined in
 
-[timespan.ts:526](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L526)
+[timespan.ts:523](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L523)
 
 ___
 
@@ -360,7 +360,7 @@ The TimeFrame object representing the timespan.
 
 #### Defined in
 
-[timespan.ts:461](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L461)
+[timespan.ts:458](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L458)
 
 ___
 
@@ -378,7 +378,7 @@ The duration in days.
 
 #### Defined in
 
-[timespan.ts:413](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L413)
+[timespan.ts:410](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L410)
 
 ___
 
@@ -396,7 +396,7 @@ The duration in hours.
 
 #### Defined in
 
-[timespan.ts:401](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L401)
+[timespan.ts:398](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L398)
 
 ___
 
@@ -414,7 +414,7 @@ The duration in milliseconds.
 
 #### Defined in
 
-[timespan.ts:369](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L369)
+[timespan.ts:366](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L366)
 
 ___
 
@@ -432,7 +432,7 @@ The duration in minutes.
 
 #### Defined in
 
-[timespan.ts:389](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L389)
+[timespan.ts:386](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L386)
 
 ___
 
@@ -450,7 +450,7 @@ The duration in months.
 
 #### Defined in
 
-[timespan.ts:437](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L437)
+[timespan.ts:434](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L434)
 
 ___
 
@@ -468,7 +468,7 @@ The duration in seconds.
 
 #### Defined in
 
-[timespan.ts:377](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L377)
+[timespan.ts:374](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L374)
 
 ___
 
@@ -486,7 +486,7 @@ The string representation of the timespan.
 
 #### Defined in
 
-[timespan.ts:361](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L361)
+[timespan.ts:358](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L358)
 
 ___
 
@@ -504,7 +504,7 @@ The TimeFrame object representing the timespan.
 
 #### Defined in
 
-[timespan.ts:353](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L353)
+[timespan.ts:350](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L350)
 
 ___
 
@@ -522,7 +522,7 @@ The duration in weeks.
 
 #### Defined in
 
-[timespan.ts:425](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L425)
+[timespan.ts:422](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L422)
 
 ___
 
@@ -540,7 +540,7 @@ The duration in years.
 
 #### Defined in
 
-[timespan.ts:449](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L449)
+[timespan.ts:446](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L446)
 
 ___
 
@@ -565,7 +565,7 @@ A Timespan object representing the specified number of days.
 
 #### Defined in
 
-[timespan.ts:278](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L278)
+[timespan.ts:275](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L275)
 
 ___
 
@@ -590,7 +590,7 @@ A Timespan object representing the specified number of hours.
 
 #### Defined in
 
-[timespan.ts:266](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L266)
+[timespan.ts:263](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L263)
 
 ___
 
@@ -615,7 +615,7 @@ A Timespan object representing the specified number of milliseconds.
 
 #### Defined in
 
-[timespan.ts:223](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L223)
+[timespan.ts:220](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L220)
 
 ___
 
@@ -640,7 +640,7 @@ A Timespan object representing the specified number of minutes.
 
 #### Defined in
 
-[timespan.ts:254](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L254)
+[timespan.ts:251](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L251)
 
 ___
 
@@ -665,7 +665,7 @@ A Timespan object representing the specified number of months.
 
 #### Defined in
 
-[timespan.ts:302](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L302)
+[timespan.ts:299](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L299)
 
 ___
 
@@ -690,15 +690,28 @@ A Timespan object representing the specified number of seconds.
 
 #### Defined in
 
-[timespan.ts:242](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L242)
+[timespan.ts:239](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L239)
 
 ___
 
 ### fromString
 
-▸ `Static` **fromString**(`input`): [`Timespan`](../wiki/timespan.Timespan)
+▸ `Static` **fromString**(`input`, `startDate?`): [`Timespan`](../wiki/timespan.Timespan)
 
 Create a Timespan instance from a string input.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `input` | `string` | The input string representing the timespan. |
+| `startDate` | `Date` | - |
+
+#### Returns
+
+[`Timespan`](../wiki/timespan.Timespan)
+
+A Timespan instance representing the parsed timespan.
 
 **`Example`**
 
@@ -722,21 +735,9 @@ Create a Timespan instance from a string input.
 
 Error if the input is invalid or contains an invalid unit.
 
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `input` | `string` | The input string representing the timespan. |
-
-#### Returns
-
-[`Timespan`](../wiki/timespan.Timespan)
-
-A Timespan instance representing the parsed timespan.
-
 #### Defined in
 
-[timespan.ts:151](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L151)
+[timespan.ts:151](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L151)
 
 ___
 
@@ -761,7 +762,7 @@ A Timespan object representing the specified number of weeks.
 
 #### Defined in
 
-[timespan.ts:290](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L290)
+[timespan.ts:287](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L287)
 
 ___
 
@@ -786,4 +787,4 @@ A Timespan object representing the specified number of years.
 
 #### Defined in
 
-[timespan.ts:314](https://github.com/mikejg101/timespan/blob/d4784d7/src/timespan.ts#L314)
+[timespan.ts:311](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L311)
