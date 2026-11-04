@@ -5,8 +5,6 @@
 
 ### Modules
 
-- [date-unit-calculator](../wiki/date-unit-calculator)
-- [date-unit-conversion-map](../wiki/date-unit-conversion-map)
 - [index](../wiki/index)
 - [timeframe](../wiki/timeframe)
 - [timespan](../wiki/timespan)

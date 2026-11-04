@@ -1,11 +1,11 @@
 # @undercroft/timespan
 
+Public API is the `Timespan` class re-exported from the package root. Internal converters and calculators are not part of the supported surface.
+
 ## Table of contents
 
 ### Modules
 
-- [date-unit-calculator](../wiki/date-unit-calculator)
-- [date-unit-conversion-map](../wiki/date-unit-conversion-map)
 - [index](../wiki/index)
 - [timeframe](../wiki/timeframe)
 - [timespan](../wiki/timespan)

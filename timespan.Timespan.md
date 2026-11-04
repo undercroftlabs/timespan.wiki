@@ -53,6 +53,10 @@ Represents a time span between two dates.
 - [fromString](../wiki/timespan.Timespan#fromstring)
 - [fromWeeks](../wiki/timespan.Timespan#fromweeks)
 - [fromYears](../wiki/timespan.Timespan#fromyears)
+- [equals](../wiki/timespan.Timespan#equals)
+- [compareTo](../wiki/timespan.Timespan#compareto)
+- [equals](../wiki/timespan.Timespan#equals-1) (static)
+- [compareTo](../wiki/timespan.Timespan#compareto-1) (static)
 
 ## Constructors
 
@@ -788,3 +792,83 @@ A Timespan object representing the specified number of years.
 #### Defined in
 
 [timespan.ts:311](https://github.com/mikejg101/timespan/blob/96e8f07/src/timespan.ts#L311)
+
+___
+
+### equals
+
+▸ **equals**(`other`, `compareBy?`): `boolean`
+
+Check if two timespans are equal.
+
+`compareBy` defaults to `'duration'` (total milliseconds). Pass `'range'` to require matching start and end dates.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `other` | [`Timespan`](../wiki/timespan.Timespan) | The other Timespan to compare with. |
+| `compareBy?` | `"range"` \| `"duration"` | `'range'` for start and end dates, `'duration'` for total duration. |
+
+#### Returns
+
+`boolean`
+
+___
+
+### compareTo
+
+▸ **compareTo**(`other`): `number`
+
+Compare this timespan to another by duration.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `other` | [`Timespan`](../wiki/timespan.Timespan) | The other Timespan to compare with. |
+
+#### Returns
+
+`number`
+
+A negative number if this timespan is shorter, a positive number if it is longer, and `0` if the durations are equal.
+
+___
+
+### equals
+
+▸ `Static` **equals**(`ts1`, `ts2`, `compareBy?`): `boolean`
+
+Check if two timespans are equal. Same rules as the instance method.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `ts1` | [`Timespan`](../wiki/timespan.Timespan) | The first Timespan. |
+| `ts2` | [`Timespan`](../wiki/timespan.Timespan) | The second Timespan. |
+| `compareBy?` | `"range"` \| `"duration"` | `'range'` for start and end dates, `'duration'` for total duration. |
+
+#### Returns
+
+`boolean`
+
+___
+
+### compareTo
+
+▸ `Static` **compareTo**(`ts1`, `ts2`): `number`
+
+Compare two timespans by duration. Same rules as the instance method.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `ts1` | [`Timespan`](../wiki/timespan.Timespan) | The first Timespan. |
+| `ts2` | [`Timespan`](../wiki/timespan.Timespan) | The second Timespan. |
+
+#### Returns
+
+`number`
